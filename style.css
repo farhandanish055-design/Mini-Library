@@ -1,0 +1,98 @@
+/* page */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  margin: 0;
+  padding: 40px;
+}
+
+/* title */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* form */
+#bookForm {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+#bookForm input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+#bookForm button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#bookForm button:hover {
+  background: #43a047;
+}
+
+/* library grid */
+#library {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* book card */
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.15s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card p {
+  margin: 6px 0;
+}
+
+/* buttons inside card */
+.card button {
+  margin-top: 10px;
+  margin-right: 6px;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* toggle button */
+.toggle {
+  background: #2196f3;
+  color: white;
+}
+
+.toggle:hover {
+  background: #1e88e5;
+}
+
+/* remove button */
+.remove {
+  background: #e53935;
+  color: white;
+}
+
+.remove:hover {
+  background: #d32f2f;
+}
